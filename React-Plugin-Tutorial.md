@@ -1,0 +1,1 @@
+Information on building a React plugin
