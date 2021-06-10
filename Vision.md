@@ -1,0 +1,11 @@
+The ConSolid Project is a 4-year research project which started in November 2019 and is funded by Research Foundation Flanders (FWO) as a personal grant Strategic Basic Research. The project is concerned with the digital representation of the built environment through (Semantic) Web Technologies (SWT).
+
+Over the last years, a lot of research has gone into developing the technological foundations for the so-called "BIM Maturity Level 3". What the mysterious BIM Level 3 is, is still a topic of discussion, although there are some agreements on a conceptual level. As you can see on the below figure, BIM Level 3 is all about "Integrated, Interoperable Data", using Web services. In contrast with the document-oriented BIM Level 2, Level 3 is about small, interconnected data snippets, which may be provided by various actors and may have very divergent core topics. 
+
+![BIM Levels of maturity](http://3.bp.blogspot.com/-IyJHcRrJGOU/T3zV6EccaNI/AAAAAAAAATQ/5VFjn3I_lGc/s1600/120404_UK_BIM_Maturity_Levels_IFC.JPG)
+
+One of the technologies that gains a lot of traction to support such ecosystem is the stack of Semantic Web technologies. The field of Linked Data and Semantic Web technologies for the AEC industry has been steadily growing, yielding a good number of ontologies (Semantic Web data models) to describe multiple facets of a built asset during its life cycle, such as topology, product classification, (evolving) properties, damages, sensor data, project planning, geometry and more. Moreover, these same technologies that allow to describe building data are used over the entire Web to describe other disciplines as well, which means a multidisciplinary, machine-readable network of data comes into view, only limited by the size of the World Wide Web.
+
+Such network would in fact provide the basis for a "federated" Common Data Environment (CDE). In a federated CDE, there is no single cloud server that hosts all project information. Data on one server may point at data on another one and give some more information about it. When these pointers are following the structure of the Resource Description Framework (RDF) (the cornerstone standard of the Semantic Web), a network of "Linked Data" is formed. 
+
+[... to be continued]
